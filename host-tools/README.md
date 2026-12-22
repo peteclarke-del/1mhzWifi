@@ -272,4 +272,4 @@ Planned later SSD tools include `HGET` HTTP/HTTPS and `VIEWDAT`. Viewdata
 will reuse the stream transport but has its own MODE 7/Prestel renderer and
 key mapping rather than passing its data through the VT100 renderer.
 
-See [the implementation plan](docs/ssh_https_plan.md).
+See [the network tools design](docs/network_tools.md).

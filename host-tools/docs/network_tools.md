@@ -1,4 +1,4 @@
-# Pi1MHz network tools plan
+# Pi1MHz network tools
 
 ## Product boundary
 
@@ -90,7 +90,7 @@ not use the VT100 renderer. It needs:
 - configurable raw TCP or Telnet transport; and
 - recorded page fixtures split across arbitrary network reads.
 
-## Roadmap
+## Planned work
 
 ### Milestone 1: terminal and SSH
 

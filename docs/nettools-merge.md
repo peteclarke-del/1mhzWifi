@@ -15,7 +15,7 @@ upstream ElkWiFi repository in place.
 | root `Makefile` | `host-tools/Makefile` and repository `Makefile` | Split into component and unified entry points |
 | root `README.md` | `host-tools/README.md` | Imported and revised for the combined repository |
 | `docs/secure_service_abi.md` | `host-tools/docs/secure_service_abi.md` | Imported with the reconciled command allocation |
-| `docs/ssh_https_plan.md` | `host-tools/docs/ssh_https_plan.md` | Imported and revised to reference central packages |
+| `docs/ssh_https_plan.md` | `host-tools/docs/network_tools.md` | Imported and revised to reference central packages |
 | `patches/pi1mhz-mailbox-emulator/` | `emulator/pi1mhz-mailbox/` | Imported as the reusable mailbox/JIM implementation |
 | secure firmware source files | `pi-side/pi1mhz/overlay/src/` | Imported into the central Pi overlay |
 | secure core test | (retired) | Pi1MHz merged the ABI core with PR #20 and tests it in `src/tests/secure` |
