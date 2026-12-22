@@ -80,7 +80,7 @@ Run this from the 1MHz-WiFi repository root:
 ```
 
 The command fetches Pi1MHz at the commit in `pi-side/upstream.env` and ElkWiFi
-at `7bf366c97bec18bd238963c95e6f2aa6893cdb3a` into `.build-upstream/`, resets
+at `7bf366c97bec18bd238963c95e6f2aa6893cdb3a` into `$ROM_UPSTREAM_CACHE` (default `${XDG_CACHE_HOME:-$HOME/.cache}/1mhzwifi/upstream`, outside the tree), resets
 both to those commits, and composes the ROM sources in `.build-rom/`: Pi1MHz's
 `beeb/1mhz-wifi/src`, this project's patches to it, its own sources, and
 `wicfs.asm` with the inherited stack. `PI1MHZ_SOURCE` and `ELKWIFI_SOURCE`

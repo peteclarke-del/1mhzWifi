@@ -121,7 +121,8 @@ reaches the path, so the fix is carried as
 
 See `1mhz-wifi/README.md` for the images and `../docs/building.md` for the
 procedure. In short, `./build_rom.sh` fetches Pi1MHz and ElkWiFi at their
-pinned commits into `../.build-upstream`, composes the sources in
+pinned commits into `$ROM_UPSTREAM_CACHE` (default
+`${XDG_CACHE_HOME:-$HOME/.cache}/1mhzwifi/upstream`), composes the sources in
 `../.build-rom`, and writes every image to `../build/pi1mhz-all/Pi1MHz/`.
 `../build/elkwifi_pi1mhz.rom` is kept as a compatibility symbolic link to
 `1mhz-wifi.rom`. The release build checks the size and recorded SHA-256 of

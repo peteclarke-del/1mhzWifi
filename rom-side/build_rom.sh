@@ -36,7 +36,7 @@ ELKWIFI_COMMIT=7bf366c97bec18bd238963c95e6f2aa6893cdb3a
 own_dir="$script_dir/1mhz-wifi/src"
 rom_patch_dir="$script_dir/1mhz-wifi/patches"
 patch_dir="$script_dir/inherited/patches"
-cache=${ROM_UPSTREAM_CACHE:-"$root_dir/.build-upstream"}
+cache=${ROM_UPSTREAM_CACHE:-"${XDG_CACHE_HOME:-$HOME/.cache}/1mhzwifi/upstream"}
 
 fetch() {   # url commit dir [existing checkout]
     if [ -n "${4:-}" ]; then
