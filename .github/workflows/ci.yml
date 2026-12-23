@@ -21,7 +21,7 @@ jobs:
           sudo apt-get install -y build-essential git ripgrep unzip zlib1g-dev imagemagick
           git clone https://github.com/stardot/beebasm.git /tmp/beebasm
           git -C /tmp/beebasm checkout ca2cc5fd2fa3f73da3b0682ad004b2aca99840c3
-          make -C /tmp/beebasm/src code
+          make -C /tmp/beebasm/src code WARNFLAGS="-Wall -Wno-array-bounds"
           make deps
       - name: Run unified tests
         run: make test BEEBASM=/tmp/beebasm/beebasm
